@@ -1,0 +1,49 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "title": "Training Mission",
+      "background": "level1_training_mission_bg.png",
+      "background_alias": "level1_background.png",
+      "bgm": "level1_training_mission_bgm.wav",
+      "bgm_alias": "level1_bgm.wav",
+      "mood": "calm exploration, soft space vibe"
+    },
+    {
+      "level": 2,
+      "title": "Toxic River Mission",
+      "background": "level2_toxic_river_mission_bg.png",
+      "background_alias": "level2_background.png",
+      "bgm": "level2_toxic_river_mission_bgm.wav",
+      "bgm_alias": "level2_bgm.wav",
+      "mood": "more tension, stronger pulse"
+    },
+    {
+      "level": 3,
+      "title": "Moon Base Escape",
+      "background": "level3_moon_base_escape_bg.png",
+      "background_alias": "level3_background.png",
+      "bgm": "level3_moon_base_escape_bgm.wav",
+      "bgm_alias": "level3_bgm.wav",
+      "mood": "mid-level action, stronger heroic vibe"
+    },
+    {
+      "level": 4,
+      "title": "Nebula Rescue",
+      "background": "level4_nebula_rescue_bg.png",
+      "background_alias": "level4_background.png",
+      "bgm": "level4_nebula_rescue_bgm.wav",
+      "bgm_alias": "level4_bgm.wav",
+      "mood": "danger and urgency, heavier drums"
+    },
+    {
+      "level": 5,
+      "title": "Final Galaxy Evacuation",
+      "background": "level5_final_galaxy_evacuation_bg.png",
+      "background_alias": "level5_background.png",
+      "bgm": "level5_final_galaxy_evacuation_bgm.wav",
+      "bgm_alias": "level5_bgm.wav",
+      "mood": "most intense, warrior + epic space finale"
+    }
+  ]
+}
